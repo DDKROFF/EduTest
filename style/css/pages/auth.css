@@ -1,0 +1,13 @@
+.auth-wrap{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px;background:linear-gradient(150deg,#eef2ff 0%,#f5f6fa 55%,#f8fafc 100%)}
+.auth-card{background:#fff;padding:36px;border-radius:18px;box-shadow:0 24px 55px -18px rgba(15,23,42,.28),0 2px 6px rgba(15,23,42,.06);border:1px solid var(--border);width:100%;max-width:400px;display:flex;flex-direction:column;gap:15px}
+.auth-card h1{color:var(--ink);margin:0;font-size:25px;font-weight:750;letter-spacing:-.02em}
+.auth-card .muted{margin-bottom:4px}
+.auth-card label{display:flex;flex-direction:column;gap:7px;font-size:13px;font-weight:600;color:var(--text-2)}
+.auth-card label>input{padding:13px 14px;font-size:15px}
+.auth-card .btn-block{padding:13px;font-size:15.5px;margin-top:4px}
+.auth-mark{width:46px;height:46px;border-radius:13px;background:linear-gradient(135deg,#6366f1 0%,#4f46e5 100%);color:#fff;display:flex;align-items:center;justify-content:center;font-size:21px;line-height:1;box-shadow:0 4px 12px rgba(79,70,229,.35);margin-bottom:6px}
+
+.captcha-field{display:flex;flex-direction:column;gap:8px}
+.captcha-title{font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.captcha-svg{width:100%;height:auto;border-radius:12px;display:block;background:#eef2ff;border:1px solid #e0e5ff}
+.captcha-input{letter-spacing:6px;text-align:center;font-size:18px;font-weight:700;text-transform:uppercase}

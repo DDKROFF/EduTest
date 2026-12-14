@@ -1,0 +1,66 @@
+:root{
+  --accent:#4462e7;
+  --accent-dark:#383aca;
+  --accent-soft:#eef2ff;
+  --accent-ring:rgba(79,70,229,.18);
+
+  --ink:#0f172a;
+  --text:#334155;
+  --text-2:#475569;
+  --muted:#64748b;
+
+  --bg:#f4f6fb;
+  --card:#ffffff;
+  --border:#e3e6ee;
+  --border-soft:#eceef4;
+
+  --green:#16a34a;  --green-soft:#dcfce7; --green-text:#14532d;
+  --amber:#d97706;  --amber-soft:#fef3c7; --amber-text:#92400e;
+  --red:#dc2626;    --red-soft:#fee2e2;   --red-text:#991b1b;
+  --blue:#2563eb;   --blue-soft:#dbeafe;  --blue-text:#1d4ed8;
+
+  --radius:14px;
+  --radius-sm:10px;
+  --shadow:0 1px 2px rgba(15,23,42,.05);
+  --shadow-md:0 8px 22px -10px rgba(15,23,42,.16);
+}
+
+body{
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.55;
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+  font-size:15px;
+}
+
+.container{
+  width:100%;
+  max-width:1140px;
+  margin:0 auto;
+  padding:32px 22px 36px;
+  flex:1;
+}
+
+h1{font-size:26px;font-weight:750;letter-spacing:-.02em;color:var(--ink);line-height:1.25;margin-bottom:16px}
+h2{font-size:17px;font-weight:700;letter-spacing:-.01em;color:var(--ink)}
+h3{font-size:15.5px;font-weight:650;color:var(--ink)}
+h4{font-size:12px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--muted)}
+
+.muted{color:var(--muted);font-size:13.5px}
+
+.page-head{display:flex;align-items:flex-end;justify-content:space-between;gap:14px 22px;flex-wrap:wrap;margin-bottom:22px}
+.page-head h1{margin:0}
+.page-head .subtitle,.page-head .muted{margin:7px 0 0;font-size:13.5px;color:var(--muted)}
+.page-head .page-actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+
+.back-link{margin:0 0 16px}
+.back-link a{display:inline-flex;align-items:center;gap:7px;color:var(--muted);font-size:13px;font-weight:500;transition:color .15s}
+.back-link a:hover{color:var(--accent)}
+
+.footer{margin-top:auto;border-top:1px solid var(--border);background:#fff;text-align:center;padding:16px 20px;font-size:12.5px;color:var(--muted)}
+
+.not-found{min-height:62vh;display:flex;align-items:center;justify-content:center}
+.not-found .empty-state{max-width:380px;width:100%}

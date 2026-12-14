@@ -1,0 +1,9 @@
+Options -Indexes
+DirectoryIndex index.php
+
+<FilesMatch "\.(sql|log|env|ini|md|lock|bak|old|sh)$">
+    Require all denied
+</FilesMatch>
+
+AddType application/xml .xml
+AddType text/plain .txt

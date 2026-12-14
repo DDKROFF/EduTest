@@ -1,0 +1,20 @@
+.question-card{padding:20px;margin-bottom:18px}
+.question-card h3{font-size:14px;font-weight:700;color:var(--muted);text-transform:uppercase;letter-spacing:.06em;margin-bottom:13px;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.question-card h3 .q-id{color:#c3cad8;font-weight:600}
+
+.question-card .answers{margin-top:16px;padding-top:16px;border-top:1px dashed var(--border)}
+.question-card .answers h4{font-size:11px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--muted);margin-bottom:11px}
+.question-card .answers ul{display:flex;flex-direction:column}
+.question-card .answers li{padding:9px 2px;display:flex;align-items:center;gap:10px;flex-wrap:wrap;border-bottom:1px dashed var(--border-soft);font-size:14px}
+.question-card .answers li:last-child{border-bottom:none}
+.answer-row{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-bottom:9px}
+.answer-row input[type=text]{flex:1;min-width:150px}
+
+.test-form-card{max-width:680px}
+.test-form-card label{display:block;margin-bottom:2px}
+.test-form-card label .muted{display:block;margin-top:6px;font-weight:400}
+
+@media (max-width:640px){
+  .question-card{padding:17px}
+  .question-card .answers li{font-size:13.5px}
+}
